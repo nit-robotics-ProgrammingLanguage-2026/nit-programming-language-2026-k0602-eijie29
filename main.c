@@ -4,17 +4,19 @@ int main(void)
 {
     int n;
     scanf("%d", &n);
-    /* TODO */
-     if (n < 0) {
+
+    if (n < 0) {
         printf("NG\n");
     } 
-    else 
+    else
     {
-        int sum = 0;
-        for (int i = 1; i <= n; i+=2)
-         {
+        long long sum = 0;
+        for (long long i = 1; i <= n; i += 2) 
+        {
             sum += i;
-         }
         }
+        printf("%lld\n", sum);
+    }
+
     return 0;
 }
